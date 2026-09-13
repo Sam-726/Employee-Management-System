@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+.next/
+build/
+
+# Logs
+*.log
